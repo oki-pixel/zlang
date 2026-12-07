@@ -1,0 +1,13 @@
+name = "zlang-ai"
+main = "ai-proxy.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Comma-separated list of sites allowed to call this Worker.
+# Replace with your GitHub Pages address, e.g. "https://oki-pixel.github.io"
+ALLOWED_ORIGIN = "*"
+# Claude model used for grading and explanations
+MODEL = "claude-haiku-5-5"
+
+# The API key is a secret, never put it here:
+#   npx wrangler secret put ANTHROPIC_API_KEY
